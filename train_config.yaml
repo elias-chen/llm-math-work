@@ -1,0 +1,17 @@
+model_type: gemma3_text
+model: /data0/csy/models/models/google--gemma-3-270m/snapshots/master
+tuner_type: lora
+dataset: train.jsonl
+val_dataset: valid.jsonl
+output_dir: ./output
+num_train_epochs: 10
+lora_rank: 16
+lora_alpha: 32
+learning_rate: 2e-4
+warmup_ratio: 0.05
+max_length: 2048
+save_total_limit: 2
+save_strategy: steps
+save_steps: 100
+eval_strategy: steps
+eval_steps: 100
